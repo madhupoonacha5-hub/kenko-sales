@@ -1,150 +1,135 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Signature to go-live: control tower (illustrative)</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Go-live story: single studios first, then chains (illustrative)</title>
 <style>
-:root{--ink:#12202B;--mut:#5B6B77;--bg:#EEF2F4;--card:#fff;--line:#D8E0E5;--teal:#0F8B8D;--amb:#B87400;--red:#D64550;--blue:#2F5BEA;--tealbg:#DDF1F0;--ambbg:#FBEFD3;--redbg:#F9E0E2}
-@media(prefers-color-scheme:dark){:root{--ink:#E8EEF2;--mut:#9DB0BD;--bg:#0F1A22;--card:#16252F;--line:#2A3D49;--teal:#38C2C4;--amb:#F0B340;--tealbg:#0E3A3B;--ambbg:#40320F;--redbg:#43191D}}
-*{box-sizing:border-box}html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:15px/1.45 "Avenir Next","Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
-.wrap{max-width:1180px;margin:0 auto;padding:16px}
-header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
-h1{font-size:20px;margin:0;letter-spacing:-.01em}h1 small{display:block;font-weight:500;color:var(--mut);font-size:13px}
-.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-button,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
-button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-button.inj{border-color:var(--red);color:var(--red)}
-.clock{display:flex;align-items:center;gap:12px;margin:12px 0 4px}.clock b{font-size:28px;min-width:92px}.clock input{flex:1}
-#st{min-height:20px;font-size:13px;color:var(--mut);margin-bottom:8px}
-.cap{background:var(--ink);color:var(--bg);border-radius:12px;padding:14px 18px;margin-bottom:14px}
-.cap h2{margin:0 0 2px;font-size:17px}.cap p{margin:0;opacity:.9;max-width:78ch}
-.grid{display:grid;gap:14px}.k{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}.two{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
-@media(max-width:900px){.two{grid-template-columns:1fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
-.card h3{margin:0 0 8px;font-size:15px}.kpi b{display:block;font-size:26px;letter-spacing:-.02em}.kpi span{color:var(--mut);font-size:13px}
-.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}th{text-align:left;color:var(--mut);font-weight:500;padding:4px 6px;border-bottom:1px solid var(--line)}td{padding:6px;border-bottom:1px solid var(--line);white-space:nowrap}
-.g{display:flex;gap:3px}.g i{width:22px;height:8px;border-radius:2px;background:var(--line)}.g i.d{background:var(--teal)}.g i.w{background:var(--amb)}
-.ch{padding:2px 8px;border-radius:99px;font-size:12px;font-weight:600}.G{background:var(--tealbg);color:var(--teal)}.A{background:var(--ambbg);color:var(--amb)}.R{background:var(--redbg);color:var(--red)}.N{background:var(--line);color:var(--mut)}
-.feed p{margin:0 0 8px;font-size:13.5px}.feed small{color:var(--mut)}
-.bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--blue)}
-.big{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.big .kpi b{font-size:40px}
-.verdict{font-size:17px;font-weight:600;padding:14px 18px;border-radius:12px;margin-bottom:14px}
-.ga{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:700px){.ga{grid-template-columns:1fr}}
-.ga li{margin-bottom:4px}.ga ul{margin:0;padding-left:18px}
-footer{color:var(--mut);font-size:12.5px;margin:16px 0 8px}
-select{margin:2px 0 8px;width:100%}label{font-size:13px;color:var(--mut)}
-.hide{display:none}
+:root{--ink:#12202B;--mut:#5B6B77;--bg:#EEF2F4;--card:#fff;--line:#D8E0E5;--teal:#0F8B8D;--amb:#C98300;--red:#D64550;--blue:#2F5BEA;--tb:#DDF1F0;--ab:#FBEFD3;--rb:#F9E0E2}
+@media(prefers-color-scheme:dark){:root{--ink:#E8EEF2;--mut:#9DB0BD;--bg:#0F1A22;--card:#16252F;--line:#2A3C48;--tb:#0E3A3B;--ab:#40320F;--rb:#43191D;--amb:#E8A317}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Avenir Next","Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+h1{font-size:20px;margin:0}h1 small{display:block;font-weight:500;color:var(--mut);font-size:13px}
+.r{display:flex;flex-wrap:wrap;gap:6px;align-items:center}button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
+button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}button:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+nav{margin:12px 0 0}.clock{display:flex;align-items:center;gap:12px;margin:10px 0}.clock b{font-size:26px;min-width:100px}.clock input{flex:1}
+.cap{background:var(--ink);color:var(--bg);border-radius:12px;padding:14px 18px;margin-bottom:14px}.cap small{opacity:.7}.cap h2{margin:2px 0;font-size:18px}.cap p{margin:0;opacity:.9;max-width:80ch}
+.dots{display:flex;gap:6px;margin-top:10px}.dots i{height:5px;flex:1;border-radius:3px;background:#ffffff33}.dots i.d{background:#5DD6C9}
+.grid{display:grid;gap:14px}.k{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}.two{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}@media(max-width:900px){.two{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.card h3{margin:0 0 8px;font-size:15px}
+.kpi b{display:block;font-size:26px;letter-spacing:-.02em}.kpi span{color:var(--mut);font-size:13px}.big .kpi b{font-size:42px}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}th{text-align:left;color:var(--mut);font-weight:500;padding:4px 6px;border-bottom:1px solid var(--line)}td{padding:6px;border-bottom:1px solid var(--line)}
+.ch{padding:2px 8px;border-radius:99px;font-size:12px;font-weight:600;white-space:nowrap}.G{background:var(--tb);color:var(--teal)}.A{background:var(--ab);color:var(--amb)}.R{background:var(--rb);color:var(--red)}.N{background:var(--line);color:var(--mut)}
+.bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin:4px 0}.bar i{display:block;height:100%;background:var(--blue)}
+.v{display:none}.v.on{display:block}.mut{color:var(--mut);font-size:13px}select{font:inherit;width:100%;margin:2px 0 8px;padding:6px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.mail{max-width:820px;margin:0 auto;padding:0;overflow:hidden}.mh{background:#12202B;color:#fff;padding:16px 20px}.mh small{color:#7FB0FF}.mh h3{font-size:19px;margin:2px 0}.mb{padding:16px 20px}.mb h4{margin:14px 0 4px;font-size:14px}.mb ul{margin:0;padding-left:18px}.tk{background:var(--tb);border-left:4px solid var(--teal);padding:10px 12px;border-radius:6px}.ask{background:var(--ab);border:1px solid var(--amb);border-radius:8px;padding:10px 12px}
+.m3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.m3 div{border:1px solid var(--line);border-radius:8px;padding:8px}.m3 b{font-size:24px;display:block}.m3 span{font-size:12px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}.steps div{border:1px solid var(--line);border-radius:8px;padding:8px;font-size:13px}
+footer{color:var(--mut);font-size:12.5px;margin:14px 0}@media print{header,nav,.clock,.cap,footer,.noprint{display:none}.v{display:none}#v-email{display:block}}
 </style></head><body><div class="wrap">
-<header><h1>Signature to go-live control tower<small>Auto-running emulator · synthetic data for illustration</small></h1>
-<div class="ctl"><button id="tS" aria-pressed="true">Sales view</button><button id="tE" aria-pressed="false">Exec view</button><button id="tM" aria-pressed="false">Weekly email</button><span style="width:8px"></span>
-<button id="pp">Pause</button><button id="sp" aria-label="Playback speed">1×</button><button id="rs">Restart</button><button id="ij" class="inj">Inject late export</button></div></header>
-<div class="clock"><b id="day">Day 0</b><input id="sc" type="range" min="0" max="50" step="1" value="0" aria-label="Scrub timeline"></div>
-<div id="st" role="status" aria-live="polite"></div>
-<div class="cap"><h2 id="ct"></h2><p id="cx"></p></div>
+<header><h1>Go-live story: single studios first, then chains<small>Auto-running emulator · synthetic data, not Kenko figures</small></h1>
+<div class="r"><button id="pp">Pause</button><button id="sp">1×</button><button id="pv" aria-label="Previous chapter">‹ Chapter</button><button id="nx" aria-label="Next chapter">Chapter ›</button><button id="rs">Restart</button></div></header>
+<nav class="r" id="nav"></nav>
+<div class="clock"><b id="wk"></b><input id="sc" type="range" min="1" max="28" step="0.25" value="1" aria-label="Scrub weeks"><span class="ch N" id="ph"></span></div>
+<div class="cap"><small id="cs"></small><h2 id="ct"></h2><p id="cx"></p><div class="dots" id="dt"></div></div>
 
-<section id="sales"><div class="grid k" id="kp"></div>
-<div class="grid two" style="margin-top:14px">
-<div class="card tw"><h3>Every implementation, coloured by forecast</h3><div id="tb"></div></div>
-<div class="grid" style="align-content:start">
-<div class="card"><h3>Quote a date</h3><label for="q1">Locations</label><select id="q1"><option value="0">1 studio</option><option value="1">2 to 4</option><option value="2">5 or more</option></select>
-<label for="q2">Hardware or payments</label><select id="q2"><option value="0">Standard</option><option value="1">Custom</option></select>
-<label for="q3">Source data</label><select id="q3"><option value="0">Clean export</option><option value="1">Messy</option></select><div id="qo"></div></div>
-<div class="card"><h3>Capacity</h3><div id="cp"></div></div>
-<div class="card feed"><h3>Exceptions and escalations</h3><div id="fd"></div></div></div></div></section>
+<section class="v" id="v-today"><div class="grid k" id="td"></div>
+<div class="grid two" style="margin-top:14px"><div class="card"><h3>What I would change, in order</h3><ol style="margin:0;padding-left:20px"><li>Make "export request sent" a handoff-call milestone</li><li>Follow up on day 2 to 3 and phone if the file is missing</li><li>Scope the lane before signature: 2 weeks Standard, 3 weeks Standard+</li><li>Flag anything heading for a miss by day 7, with one owner</li><li>Return corrections on the first file the same day</li></ol></div>
+<div class="card"><h3>Target</h3><b style="font-size:30px">90 to 95%</b><p class="mut">of single-studio go-lives inside the SLA, with every exception flagged early, owned and told to the buyer. Only then do chains start.</p></div></div></section>
 
-<section id="exec" class="hide"><div id="vd" class="verdict"></div><div class="grid big" id="ek"></div>
-<div class="grid two" style="margin-top:14px"><div class="card"><h3>Realized on-time rate, quarter so far</h3><div id="sl"></div></div>
-<div class="card"><h3>Live now</h3><div id="lv"></div></div></div>
-<div class="card feed" style="margin-top:14px"><h3>Needs a leadership decision this week</h3><div id="dq"></div></div>
-<div class="ga" style="margin-top:14px"><div class="card"><h3>What Sales gets</h3><ul><li>A go-live date that holds, quotable in competitive deals</li><li>Implementation load visible weeks before it lands</li><li>Expansion signals handed to the AE 10 days after go-live</li></ul></div>
-<div class="card"><h3>What I would ask of Sales</h3><ul><li>A 3-minute scoping sheet on every deal</li><li>Quote only the lane the sheet qualifies</li><li>Book the kickoff slot at signature</li></ul></div></div></section>
+<section class="v" id="v-team"><div class="grid k" id="tk"></div><div class="grid two" style="margin-top:14px"><div class="card"><h3>Five fixes, switched on one at a time</h3><div id="lv"></div></div>
+<div class="grid" style="align-content:start"><div class="card"><h3>On-time rate</h3><div id="tr"></div></div><div class="card"><h3>Why studios are late (in flight)</h3><div id="rc"></div></div><div class="card"><h3>Single-studio pod capacity</h3><div id="cp"></div></div></div></div></section>
 
-<section id="mail" class="hide"><div class="card"><div class="ctl" style="margin-bottom:10px"><label for="md" style="font-size:13px;color:var(--mut)">Week ending Day</label><select id="md" style="width:auto;margin:0"><option>14</option><option>21</option><option selected>28</option><option>35</option><option>42</option><option>49</option></select><button id="cpm">Copy email HTML</button><span style="font-size:13px;color:var(--mut)">Email-safe HTML: tables and inline styles. Preview only; nothing is sent.</span></div><div id="mp"></div></div></section>
+<section class="v" id="v-sales"><div class="grid k" id="sk"></div><div class="grid two" style="margin-top:14px"><div class="card"><h3>Quote a date at handoff</h3>
+<label class="mut">Locations</label><select id="q1"><option value="0">1 studio</option><option value="1">2 to 4</option><option value="2">5 or more (chain)</option></select>
+<label class="mut">Payment processor</label><select id="q2"><option value="0">Stripe, 5 days</option><option value="1">Modern, 10 days</option><option value="2">Legacy, 20 days</option></select>
+<label class="mut">Source data</label><select id="q3"><option value="0">Clean export</option><option value="1">Needs cleanup</option></select><div id="qo"></div></div>
+<div class="grid" style="align-content:start"><div class="card"><h3>What Sales gets</h3><ul style="margin:0;padding-left:18px"><li>A date that holds, quotable in competitive deals</li><li>Load visible before it lands, kickoff slots to book</li><li>Chains quoted as pilot plus waves, tied to the legacy contract end</li></ul></div><div class="card"><h3>What I ask of Sales</h3><ul style="margin:0;padding-left:18px"><li>A 3-minute scoping sheet on every deal</li><li>Quote only the lane the sheet qualifies</li><li>Confirm the processor with the buyer at signature</li></ul></div></div></div></section>
 
-<footer>"Live" means: member and package data reconciled; payment processor tested with a charge and refund; schedule and branded app or web booking published; first live check-in completed and first auto-pay scheduled and test-run. All figures are illustrative assumptions (lanes of 14, 21 and 35 days; 7 concurrent projects; about $3 to $5K ARR per location), not Kenko AI numbers or external benchmarks. A delay becomes visible only when the day-3 input check fails, and colours change from that moment. Misses within 2 days of commit count as inside the SLA; strict on-time is shown beside it.</footer></div>
+<section class="v" id="v-exec"><div id="ev" class="card" style="font-size:18px;font-weight:600;margin-bottom:14px"></div><div class="grid k big" id="ek"></div><div class="card" style="margin-top:14px"><h3>On-time rate against the 90 to 95% band</h3><div id="et"></div></div></section>
+
+<section class="v" id="v-chain"><div class="grid two"><div class="card"><h3>Chain-ready gate</h3><div id="gt"></div></div><div class="card"><h3>Chain pod capacity</h3><div id="cc"></div></div></div>
+<div class="card tw" style="margin-top:14px"><h3>Chains against their legacy contract end dates</h3><div id="ct2"></div><p class="noprint" style="margin:10px 0 0"><button id="fx">Apply the ask: start the processor transfer at signature</button></p></div>
+<div class="steps"><div><b>1 Scope gate</b><br>No chain deal closes without signed-off scope</div><div><b>2 Pilot</b><br>One location goes live first</div><div><b>3 Lock template</b><br>Clone only from the locked template</div><div><b>4 Waves</b><br>Next wave after prior is live and 80% activated</div><div><b>5 Own exceptions</b><br>One owner per blocker, reviewed weekly</div></div></section>
+
+<section class="v" id="v-email"><div class="card mail" id="ml"></div><p class="mut noprint" style="text-align:center"><button onclick="print()">Print or save as PDF</button> Sent every Monday, built from the same numbers as the dashboards.</p></section>
+
+<footer>"Live" means data and packages reconciled; payments tested with a charge and refund; schedule and branded app or booking published; first live check-in and first auto-pay run done. The start point (about 45% on time, the rest taking 4 to 6 weeks) reflects my understanding from discussion and must be verified. All other figures are illustrative boutique-studio SaaS benchmarks, not Kenko numbers.</footer></div>
 <script>
-const LN={S:14,'S+':21,C:35},NM={S:'Standard','S+':'Standard+',C:'Complex'},GN=['Data reconciled','Payments tested','Schedule and app live','Check-in and auto-pay'],GF=[.5,.65,.85,1],CAPN=7,TARGET=92,END=50,GR=2,INJ=8;
-const LAD=['Flagged, re-plan drafted','Reminder sent (+2 days)','AE call booked (+4 days)','Executive sponsor looped (+7 days)'];
-const SEED=[['Pilates Loft','S',0,3.6,0,1,''],['Barre House','S',1,3.6,4,0,'late data'],['Iron Box Boxing','S',2,3,0,0,''],['Flow Yoga','S+',3,4.8,0,1,''],['Summit Fitness, 8 locations','C',4,25.6,9,1,'bad data'],['Cycle Lab','S',5,4.2,5,0,'late data'],['Reform Co.','S+',6,4.8,0,0,''],['HIIT Collective','S',9,3.6,0,0,''],['Studio Nine','S+',11,4.8,2,0,'missing fields'],['Lotus Yoga','S',13,2.4,2,0,'our side'],['Core Pilates','S',16,3.6,3,1,'late data'],['PowerHaus, 12 locations','C',18,38.4,0,0,''],['Bloom Barre','S',20,3.6,0,0,''],['Stride Run Club','S+',24,4.2,0,0,'']];
-const CP=[[0,'Quote only what can hold','Sales answers a short scoping sheet and the lane sets the date. Each deal takes a kickoff slot, so nobody sells a date the team cannot deliver.','Every deal is quoted from a lane and a booked slot.'],
-[4,'Inputs are due on day 3','Late exports cause most slips. On day 3 the check fails, the account is flagged, and the ladder starts: reminder at +2 days, AE call at +4, executive sponsor at +7.','Misses start with the customer, so we flag them by rule on day 3 and escalate early.'],
-[10,'Colour follows the forecast','Amber and red rows only appear once an exception is raised. Each is re-planned with the buyer and has an owner, not a silent slip.','Exceptions are flagged with weeks of runway, owned and communicated.'],
-[20,'Gates, not dates','Go-live needs data reconciled, payments tested, schedule and app live, then first check-in and auto-pay set up. If a gate fails, the date moves.','No launch goes live on a failed gate.'],
-[32,'Revenue view','Live ARR climbs, the tail shows as P90 overrun, and live deals with expansion signals hand off to the AE. The largest slip needs an executive call.','Revenue goes live sooner, and leadership sees which accounts need a decision.']];
-let D,t,sp=1,play=true,view='S';
-const $=id=>document.getElementById(id),K=v=>'$'+(v>=100?Math.round(v):v.toFixed(1))+'K',chip=(c,x)=>`<span class="ch ${c}">${x}</span>`;
-function reset(){D=SEED.map(a=>({n:a[0],l:a[1],s:a[2],a:a[3],d:a[4],x:a[5],c:a[6]}));t=0;$('st').textContent=''}
-function calc(r,T){const L=LN[r.l],e=T-r.s,live=e>=L+r.d,fg=r.d>0&&e>=3,vd=fg?r.d:0,od=fg?Math.min(e-3,r.d):0;
-return{...r,L,e,live,booked:e<0,fg,vd,commit:r.s+L,fc:r.s+L+vd,end:r.s+L+r.d,g:GF.filter(f=>e>=f*L+vd).length,lv:od>=7?3:od>=4?2:od>=2?1:0}}
-function stats(T){const l=D.map(r=>calc(r,T)),live=l.filter(r=>r.live),fl=l.filter(r=>!r.live&&!r.booked),st=l.filter(r=>!r.booked),n=live.length,
-pct=n?Math.round(100*live.filter(r=>r.d<=GR).length/n):null,spct=n?Math.round(100*live.filter(r=>r.d===0).length/n):null,
-fpct=st.length?Math.round(100*st.filter(r=>r.vd<=GR).length/st.length):null,ov=live.map(r=>r.d).sort((a,b)=>a-b),p90=n?ov[Math.ceil(.9*n)-1]:null,
-ex=l.filter(r=>r.fg),early=ex.filter(r=>r.commit-(r.s+3)>=7).length,sum=a=>a.reduce((x,r)=>x+r.a,0);
-return{l,live,fl,n,pct,spct,fpct,p90,ex,early,arrLive:sum(live),arrFl:sum(fl),late:sum(fl.filter(r=>r.vd>GR)),exp:live.filter(r=>r.x&&T-r.end>=10).length,booked:l.filter(r=>r.booked).length}}
-function slotFor(l,T){let s=Math.ceil(T);for(;s<T+80;s++)if(l.filter(r=>s>=r.s&&s<r.fc).length<CAPN)break;return s}
-function series(T){const a=[];for(let d=0;d<=T;d++){const v=D.map(r=>calc(r,d)).filter(r=>r.live);a.push(v.length?Math.round(100*v.filter(r=>r.d<=GR).length/v.length):null)}return a}
-const nx=r=>r.lv>=3?'Ask: executive sponsor call this week.':r.lv===2?'AE call booked. Sponsor next if no reply by +7 days.':'Owner working it. No leadership action yet.';
-function render(){const T=Math.floor(t),S=stats(T);
-$('day').textContent='Day '+T;$('sc').value=T;
-let c=CP[0];CP.forEach(p=>{if(T>=p[0])c=p});$('ct').textContent=c[1];$('cx').textContent=view==='S'?c[2]:c[3];
-const pc=S.pct==null?'n/a':S.pct+'%';
-if(view==='S'){
-$('kp').innerHTML=[['ARR in flight',K(S.arrFl),S.fl.length+' implementations running'],['ARR live',K(S.arrLive),S.n+' studios live'],['Inside the SLA',pc,S.n?'strict on-time '+S.spct+'% · '+S.n+' live · target '+TARGET+'%':'no go-lives yet · target '+TARGET+'%'],['Flagged with 7+ days of runway',S.ex.length?S.early+' of '+S.ex.length:'none yet','automatic flag on day 3, measured against commit'],['P90 overrun',S.p90==null?'n/a':S.p90+' days','days past commit, live studios'],['Expansion handoffs',S.exp,'live 10+ days with a signal']].map(k=>`<div class="card kpi"><span>${k[0]}</span><b>${k[1]}</b><span>${k[2]}</span></div>`).join('');
-$('tb').innerHTML='<table><tr><th scope="col">Studio</th><th scope="col">Lane</th><th scope="col">Gates</th><th scope="col">Next gate</th><th scope="col">Commit</th><th scope="col">Forecast</th><th scope="col">Status</th></tr>'+S.l.filter(r=>!r.live||T-r.end<8).sort((a,b)=>a.booked-b.booked||b.vd-a.vd).map(r=>{
-const s=r.live?chip('G','Live'):r.booked?chip('N','Booked'):r.vd>GR?chip('R','Late, re-planned'):r.vd>0?chip('A','Watch'):chip('G','On track');
-const gs=[0,1,2,3].map(i=>`<i class="${i<r.g?'d':(i===r.g&&r.fg&&!r.live?'w':'')}"></i>`).join('');
-return `<tr><td>${r.n}</td><td>${NM[r.l]}</td><td><div class="g" aria-label="${r.g} of 4 gates">${gs}</div></td><td>${r.live?'Hypercare':r.booked?'Starts day '+r.s:GN[Math.min(r.g,3)]}</td><td>Day ${r.commit}</td><td>Day ${r.fc}</td><td>${s}</td></tr>`}).join('')+'</table>';
-const n=S.fl.length;
-$('cp').innerHTML=`<b style="font-size:22px">${n} of ${CAPN}</b> slots in use<div class="bar"><i style="width:${Math.min(100,100*n/CAPN)}%;background:${n>=CAPN?'var(--red)':'var(--blue)'}"></i></div><span style="color:var(--mut);font-size:13px">Next bookable kickoff: Day ${slotFor(S.l,T)}. ${S.booked} deals booked ahead.</span>`;
-$('fd').innerHTML=S.ex.length?S.ex.map(r=>`<p><b>${r.n}</b>: export ${r.d} days late. ${r.live?'Resolved, went live Day '+r.end+'.':LAD[r.lv]+'. New date Day '+r.fc+' agreed with the buyer.'}<br><small>${r.live?'Closed':'Owner and backup assigned'} · ${K(r.a)} ARR</small></p>`).join(''):'<p><small>No exceptions yet.</small></p>';
-quote(S,T)}else if(view==='M'){mailView(S,T)}else{
-const fp=S.fpct,ok=fp!=null&&fp>=TARGET,v=$('vd');
-v.style.background=fp==null?'var(--line)':ok?'var(--tealbg)':'var(--ambbg)';v.style.color=fp==null?'var(--mut)':ok?'var(--teal)':'var(--amb)';
-v.textContent=fp==null?'Waiting for the first deal to start.':(ok?'On track: ':'Under target: ')+fp+'% of started deals are forecast inside the SLA'+(S.n?'; '+pc+' of '+S.n+' live studios landed inside it.':'; no go-lives yet.')+(S.ex.length?' '+S.early+' of '+S.ex.length+' exceptions were flagged with 7+ days of runway.':'');
-$('ek').innerHTML=[['Forecast on-time',fp==null?'n/a':fp+'%','started deals including in flight · target '+TARGET+'%'],['Realized inside SLA',pc,S.n?'strict '+S.spct+'% · '+S.n+' live':'no go-lives yet'],['P90 overrun',S.p90==null?'n/a':S.p90+' days','past commit, live studios'],['ARR forecast late',K(S.late),'of '+K(S.arrFl)+' in flight']].map(k=>`<div class="card kpi"><span>${k[0]}</span><b>${k[1]}</b><span>${k[2]}</span></div>`).join('');
-const pts=series(T).map((v,i)=>v==null?'':(i*14+6)+','+(80-v*.7)).filter(Boolean).join(' ');
-$('sl').innerHTML=`<svg viewBox="0 0 720 90" width="100%" role="img" aria-label="Realized on-time rate over time"><line x1="0" x2="720" y1="${80-TARGET*.7}" y2="${80-TARGET*.7}" stroke="var(--mut)" stroke-dasharray="4 4"/><polyline fill="none" stroke="var(--blue)" stroke-width="3" points="${pts}"/></svg><span style="color:var(--mut);font-size:13px">Dashed line is the ${TARGET}% target. Early points rest on few live studios.</span>`;
-$('lv').innerHTML=`<b style="font-size:30px">${K(S.arrLive)}</b> ARR live<br><span style="color:var(--mut)">${S.n} studios, ${S.exp} expansion handoffs ready</span>`;
-const dq=S.ex.filter(r=>!r.live).sort((a,b)=>b.a-a.a);
-$('dq').innerHTML=dq.length?dq.map(r=>`<p><b>${r.n}</b> · ${K(r.a)} ARR<br><small>Commit Day ${r.commit}, forecast Day ${r.fc}. ${nx(r)}</small></p>`).join(''):'<p><small>Nothing needs a leadership decision right now.</small></p>'}}
-function quote(S,T){const a=+$('q1').value,b=+$('q2').value,m=+$('q3').value,ln=a==2||m?'C':b?'S+':'S',sl=slotFor(S.l,T),full=S.fl.length>=CAPN;
-$('qo').innerHTML=`${chip(ln==='C'?'R':ln==='S'?'G':'A',NM[ln])}<p style="margin:8px 0 0"><b>Go-live by Day ${sl+LN[ln]}</b><br><span style="color:var(--mut);font-size:13px">Kickoff Day ${sl}, ${LN[ln]} day lane${ln==='C'?', own project plan':''}.${full?' Capacity is full today, so the date starts at the next open slot.':''}${m?' Messy data moves this to the Complex lane.':''}</span></p>`}
-let MAIL='';
-const AES=['Mark','Priya','Dana','Luis'],ae=r=>AES[SEED.findIndex(q=>q[0]===r.n)%4],CK={'late data':'#D64550','bad data':'#E39B0B','missing fields':'#2F5BEA','our side':'#5B6B77'};
-const F='font-family:Arial,Helvetica,sans-serif;';
-const bars=(rows,max,suf)=>'<table role="presentation" width="100%" cellspacing="0" cellpadding="0">'+rows.map(([l,v,c])=>`<tr><td style="${F}font-size:13px;color:#12202B;padding:3px 8px 3px 0;width:110px">${l}</td><td style="padding:3px 0"><table role="presentation" width="100%" cellspacing="0" cellpadding="0"><tr><td width="${max?Math.max(2,Math.round(100*v/max)):2}%" bgcolor="${c}" style="height:12px;font-size:0;line-height:0">&nbsp;</td><td></td></tr></table></td><td style="${F}font-size:13px;color:#12202B;padding-left:8px;width:60px;text-align:right">${v}${suf}</td></tr>`).join('')+'</table>';
-const hd=x=>`<div style="${F}font-weight:bold;font-size:15px;color:#12202B;margin:20px 0 6px">${x}</div>`;
-const li=x=>`<div style="${F}font-size:13.5px;line-height:1.5;color:#12202B;margin:0 0 6px">${x}</div>`;
-const ask=(r,T)=>{const d=T+2,m={'late data':`call ${r.n} and get the export in by Day ${d}. Onboarding has already sent the reminders.`,'bad data':`confirm with ${r.n} which source fields are authoritative so Onboarding can re-map by Day ${d}.`,'missing fields':`ask ${r.n} for the missing fields on the fix list by Day ${d}.`}[r.c];
-return `<b>${ae(r)}</b> (AE): ${m}`+(r.lv>=3?` <b>Head of Sales:</b> join the sponsor call for ${r.n}.`:'')};
-function mail(S,T){const w0=Math.max(0,T-6),fp=S.fpct,ok=fp!=null&&fp>=TARGET,open=S.ex.filter(r=>!r.live),wk=[];
-for(let d=7;d<=T;d+=7){const v=D.map(r=>calc(r,d)).filter(r=>r.live);if(v.length)wk.push(['Day '+d,Math.round(100*v.filter(r=>r.d<=GR).length/v.length),'#0F8B8D'])}
-const cs={};S.ex.forEach(r=>{cs[r.c]=(cs[r.c]||0)+(r.live?r.d:r.vd)});const cr=Object.entries(cs).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[k.charAt(0).toUpperCase()+k.slice(1),v,CK[k]]),tot=cr.reduce((a,r)=>a+r[1],0);
-const nw=S.l.filter(r=>r.live&&r.end>w0&&r.end<=T).map(r=>r.n),due=S.l.filter(r=>!r.live&&!r.booked&&r.fc>T&&r.fc<=T+7).map(r=>`${r.n} (Day ${r.fc})`),asks=open.filter(r=>r.c!=='our side'),ours=open.filter(r=>r.c==='our side'),sp=open.filter(r=>r.lv>=3).length;
-const kp=(a,b,c)=>`<td style="padding:10px;border:1px solid #D8E0E5;width:25%"><div style="${F}font-size:12px;color:#5B6B77">${a}</div><div style="${F}font-weight:bold;font-size:22px;color:#12202B">${b}</div><div style="${F}font-size:11px;color:#5B6B77">${c}</div></td>`;
-const lead=[['CEO',`${S.n} studios live, ${S.fl.length} in flight. Every exception has an owner and a date.`],['CTO',tot?`${cs['bad data']||0} of ${tot} delay-days trace to data quality. Validation at upload is the lever.`:'No delay-days yet.'],['Finance',`${K(S.late)} ARR is forecast late. First-invoice timing moves with go-live, so confirm the billing trigger.`],['Head of Sales',`${asks.length} asks for AEs this week and ${sp} sponsor call${sp===1?'':'s'}.`]];
-return `<div style="background:#EEF2F4;padding:16px"><table role="presentation" width="640" align="center" cellspacing="0" cellpadding="0" style="max-width:100%;background:#fff;border:1px solid #D8E0E5"><tr><td style="background:#12202B;padding:18px 22px"><div style="${F}font-size:12px;color:#9DB0BD;letter-spacing:.06em">ONBOARDING WEEKLY READOUT · DAYS ${w0} TO ${T}</div><div style="${F}font-weight:bold;font-size:20px;color:#fff;margin-top:4px">Signature to go-live: where we stand</div></td></tr>
-<tr><td style="padding:18px 22px"><div style="${F}font-weight:bold;font-size:15px;padding:12px 14px;border-radius:8px;background:${fp==null?'#EEF2F4':ok?'#DDF1F0':'#FBEFD3'};color:${fp==null?'#5B6B77':ok?'#0B6E70':'#8A5600'}">${fp==null?'No deals started yet.':(ok?'On track: ':'Under target: ')+fp+'% of started deals are forecast inside the SLA ('+TARGET+'% target). '+open.length+' open exception'+(open.length===1?'':'s')+', all owned.'}</div>
-<table role="presentation" width="100%" cellspacing="6" cellpadding="0" style="margin-top:10px"><tr>${kp('Forecast on-time',fp==null?'n/a':fp+'%','incl. in flight')}${kp('Realized inside SLA',S.pct==null?'n/a':S.pct+'%',S.n+' live · strict '+(S.spct==null?'n/a':S.spct+'%'))}${kp('P90 overrun',S.p90==null?'n/a':S.p90+' days','past commit')}${kp('ARR live',K(S.arrLive),K(S.late)+' forecast late')}</tr></table>
-${hd('Realized on-time rate at each week end')}${wk.length?bars(wk,100,'%'):li('No go-lives yet.')}<div style="${F}font-size:11px;color:#5B6B77">Target ${TARGET}%. Early weeks rest on few live studios.</div>
-${hd('Where the delay-days came from')}${cr.length?bars(cr,cr[0][1],' d'):li('No delays so far.')}
-${hd('Progress this week')}${li('<b>Went live:</b> '+(nw.length?nw.join(', '):'none'))}${li('<b>Due in the next 7 days:</b> '+(due.length?due.join(', '):'none'))}
-${hd('Help needed from Sales')}${asks.length?asks.map(r=>li('&#8226; '+ask(r,T))).join(''):li('Nothing this week.')}
-${ours.length?hd('On us (no Sales action)')+ours.map(r=>li(`&#8226; <b>Onboarding lead:</b> clear the internal delay on ${r.n} by Day ${T+2}.`)).join(''):''}
-${hd('What this means for each leader')}<table role="presentation" width="100%" cellspacing="0" cellpadding="0">${lead.map(([a,b])=>`<tr><td style="${F}font-weight:bold;font-size:13px;padding:5px 10px 5px 0;width:100px;vertical-align:top;border-top:1px solid #D8E0E5">${a}</td><td style="${F}font-size:13px;padding:5px 0;border-top:1px solid #D8E0E5">${b}</td></tr>`).join('')}</table>
-<div style="${F}font-size:11px;color:#5B6B77;margin-top:18px">Synthetic data for illustration, not Kenko AI numbers. A delay becomes visible only at the day-3 input check. Cause tags are assumptions to verify against real delay tags.</div></td></tr></table></div>`}
-function mailView(){const d=+$('md').value;MAIL=mail(stats(d),d);$('mp').innerHTML=MAIL}
-$('md').onchange=()=>render();
-$('cpm').onclick=async()=>{try{await navigator.clipboard.writeText('<!doctype html><html><body style="margin:0">'+MAIL+'</body></html>');$('st').textContent='Email HTML copied.'}catch(e){$('st').textContent='Copy was blocked by the browser. Select the email and copy it instead.'}};
-['q1','q2','q3'].forEach(i=>$(i).onchange=()=>render());
-$('tS').onclick=()=>sw('S');$('tE').onclick=()=>sw('E');$('tM').onclick=()=>sw('M');
-function sw(v){view=v;if(v==='M')setPlay(false);$('sales').classList.toggle('hide',v!=='S');$('exec').classList.toggle('hide',v!=='E');$('mail').classList.toggle('hide',v!=='M');['S','E','M'].forEach(k=>$('t'+k).setAttribute('aria-pressed',v===k));render()}
-function setPlay(p){play=p;$('pp').textContent=p?'Pause':'Play'}
-$('pp').onclick=()=>{if(!play&&t>=END){reset()}setPlay(!play);render()};
-$('sp').onclick=()=>{sp=sp===1?2:sp===2?4:1;$('sp').textContent=sp+'×'};
-$('rs').onclick=()=>{reset();setPlay(true);render()};
-$('sc').oninput=e=>{t=+e.target.value;render()};
-$('ij').onclick=()=>{const r=D.find(r=>r.d===0&&r.l!=='C'&&r.s<=t&&t-r.s<3)||D.find(r=>r.d===0&&r.l!=='C'&&r.s>t);
-$('st').textContent=r?(r.d=INJ,r.c='late data',`Injected: ${r.n} export will arrive ${INJ} days late. It flags on Day ${r.s+3}.`):'No eligible account right now.';render()};
-reset();if(matchMedia('(prefers-reduced-motion: reduce)').matches)setPlay(false);render();
-setInterval(()=>{if(!play)return;t+=.25*sp;if(t>=END){t=END;setPlay(false);sw('M');return}render()},250);
+const $=i=>document.getElementById(i),K=v=>'$'+(v>=100?Math.round(v):v.toFixed(1))+'K',END=28;
+const LV=[['Export request sent at handoff',3,14,'Onboarding lead','Late first file is the top cause'],['Day 2 to 3 follow-up, phone if no file',4,12,'Onboarding lead','First follow-up used to land in week 3 or 4'],['Scoping sheet and two lanes',6,10,'Sales and Onboarding','Dates were sold into the wrong lane'],['Control tower: flag by day 7',8,7,'Head of CX','Slips surfaced after the date passed'],['Import assistant: same-day corrections',10,5,'Onboarding and Eng','First file unusable until week 4']];
+const CA=['Late export','Unusable file','Training gap','Wrong lane','Capacity'],SH=[.38,.27,.15,.12,.08];
+const CHN=[['Pulse Pilates Co.',12,144,15,26],['Iron & Oak Fitness',8,96,19,27],['Summit Fitness',20,210,22,40]];
+const CPT=[[1,'today','Where we start','About 45% of single-studio go-lives land inside two weeks and the rest take four to six. Every late studio had a data issue, and leadership sees a miss only after the date has passed.','Start: under half of studios go live on time.'],
+[3,'team','Step 1: stabilise single studios','Five fixes go in one at a time, each with one owner. Watch the on-time rate climb as each switches on, and the reasons for lateness shrink.','Five owned fixes lift the on-time rate.'],
+[9,'sales','Step 2: Sales gets dates that hold','The scoping sheet picks the lane and a booked kickoff slot protects capacity. Change the inputs to quote a deal.','Sales quotes only dates that can hold.'],
+[12,'exec','Step 3: Exec sees it on one page','On-time rate, P90 and ARR live. Anything heading for a miss is flagged by day 7 with an owner.','Single studios are at 90%+ and stable.'],
+[14,'chain','Step 4: earn the right to take chains','The gate is 90%+ on time for four straight weeks. Then a dedicated chain pod is staffed so single-studio quality is protected.','The gate passed, so a chain pod is staffed.'],
+[18,'chain','Step 5: chains in waves','Pilot one location, lock the template, release each wave once the prior wave is live and 80% activated. Each chain is tracked against its legacy contract end.','Chains roll out in waves against contract dates.'],
+[23,'email','Every Monday: the exec email','One page of progress, what is at risk and why, and the specific help needed. This is how leaders hear about a risk weeks before a deadline.','Risks and asks reach leaders weekly.']];
+const TN={today:'Starting point',team:'Onboarding team view',sales:'Sales view',exec:'Exec view',chain:'Chain scale-up',email:'Weekly exec email'};
+const ramp=(w,l)=>Math.max(0,Math.min(1,(w-l[1])/2))*l[2],ot=w=>Math.round(45+LV.reduce((a,l)=>a+ramp(w,l),0));
+const streak=w=>{let n=0;for(let k=Math.floor(w);k>=1&&ot(k)>=90;k--)n++;return n};
+let UW=1;while(streak(UW)<4&&UW<END)UW++;
+let t=1,sp=1,play=true,tab='today',fix=false;
+function chs(w){return CHN.map((c,i)=>{const s=c[3]-(i===1&&fix?1.5:0),r=c[1]-1,wn=Math.ceil(r/3),p=s+2.5,fc=p+2*wn;let live=w>=p?1:0,fl=0;
+for(let k=0;k<wn;k++){const z=Math.min(3,r-3*k);if(w>=p+2*(k+1))live+=z;else if(w>=p+2*k&&w>=p)fl=z}
+if(w>=s&&w<p)fl=1;const done=live>=c[1],st=w<s?['N','Booked']:done?['G','Complete']:fc>c[4]?['R','At risk']:['G','On track'];
+return{n:c[0],tot:c[1],arr:c[2],s,dl:c[4],fc,live,fl,st,risk:fc>c[4]&&!done}})}
+function M(w){const o=ot(w),cl=chs(w),on=LV.filter(l=>w>=l[1]).length;let sa=0;for(let k=1;k<=Math.floor(w);k++)sa+=10*ot(k)/100*3.6;
+const fl=cl.reduce((a,c)=>a+c.fl,0),cu=w>=15?Math.round(100*fl/8):null;
+return{o,p90:Math.round(42-(o-45)/48*25),late:Math.round((100-o)/100*14),on,cl,sa,ca:cl.reduce((a,c)=>a+c.arr*c.live/c.tot,0),ll:cl.reduce((a,c)=>a+c.live,0),
+tl:CHN.reduce((a,c)=>a+c[1],0),su:Math.round(96-(o-45)/48*14),cu,st:streak(w),open:w>=UW,risks:cl.filter(c=>c.risk)}}
+const chip=(c,x)=>`<span class="ch ${c}">${x}</span>`,kp=a=>a.map(k=>`<div class="card kpi"><span>${k[0]}</span><b>${k[1]}</b><span>${k[2]}</span></div>`).join('');
+function spark(w){let p='';for(let k=1;k<=Math.min(END,Math.floor(w));k++)p+=(20+k*24)+','+(110-ot(k)*1)+' ';
+return`<svg viewBox="0 0 700 120" width="100%" role="img" aria-label="On-time rate by week"><rect x="0" y="${110-95}" width="700" height="${5}" fill="var(--teal)" opacity=".25"/><line x1="${20+UW*24}" x2="${20+UW*24}" y1="0" y2="120" stroke="var(--mut)" stroke-dasharray="4 4"/><polyline fill="none" stroke="var(--blue)" stroke-width="3" points="${p}"/></svg><span class="mut">Shaded band is the 90 to 95% target. Dashed line is the week the chain gate passed.</span>`}
+function render(){const w=t,m=M(w);let ci=0;CPT.forEach((c,i)=>{if(w>=c[0])ci=i});const c=CPT[ci];
+$('wk').textContent='Week '+Math.min(END,Math.floor(w));$('sc').value=w;$('ph').textContent=w<UW?'Phase 1: stabilise single studios':'Phase 2: scale to chains';
+$('cs').textContent='Showing: '+TN[tab];$('ct').textContent=c[2];$('cx').textContent=c[3];$('dt').innerHTML=CPT.map((_,i)=>`<i class="${i<=ci?'d':''}"></i>`).join('');
+document.querySelectorAll('.v').forEach(e=>e.classList.toggle('on',e.id==='v-'+tab));document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
+if(tab==='today')$('td').innerHTML=kp([['Inside 2 weeks','~45%','my understanding, to verify'],['The rest take','4 to 6 weeks','Standard window is 2 weeks'],['Late studios with a data issue','All','a third also missed a training call'],['First follow-up lands','Week 3 or 4','after the target has passed']]);
+if(tab==='team'){$('tk').innerHTML=kp([['Inside the SLA',m.o+'%','target 90 to 95%'],['P90 days to live',m.p90,'tail, not average'],['Late studios in flight',m.late,'of about 14'],['Flagged by day 7',w>=8?'All':'After the date',w>=8?'each with an owner':'not yet']]);
+$('lv').innerHTML=LV.map(l=>{const a=w>=l[1];return`<p style="margin:0 0 10px">${chip(a?'G':'N',a?'Live':'Week '+l[1])} <b>${l[0]}</b> <span class="mut">+${l[2]} pts</span><br><span class="mut">Owner: ${l[3]}. Fixes: ${l[4]}.</span></p>`}).join('');
+$('tr').innerHTML=spark(w);$('rc').innerHTML=CA.map((n,i)=>`<div class="mut">${n}: ${Math.round(m.late*SH[i]*10)/10}</div><div class="bar"><i style="width:${SH[i]*100}%"></i></div>`).join('');
+$('cp').innerHTML=`<b style="font-size:22px">${m.su}%</b> utilised<div class="bar"><i style="width:${m.su}%;background:${m.su>90?'var(--red)':'var(--blue)'}"></i></div><span class="mut">Lanes and slot booking bring load below 90%.</span>`}
+if(tab==='sales'){$('sk').innerHTML=kp([['Quotable lanes','2 and 3 weeks',w>=6?'set at scoping':'every deal quoted 2 weeks'],['Inside the SLA',m.o+'%','single studios'],['Pod load',m.su+'%','slots booked at signature'],['Chain kickoff slots',m.open?'Open':'Locked',m.open?'from Week 15':'opens Week '+UW]]);quote(m)}
+if(tab==='exec'){const r=m.risks.length;$('ev').textContent=w<UW?`${m.o}% of single studios on time and rising. ${m.on} of 5 fixes live.`:r?`Single studios hold at ${m.o}%. ${r} chain flagged at risk, with a named ask.`:`Single studios hold at ${m.o}%. Chain rollouts are on track.`;
+$('ek').innerHTML=kp([['Inside the SLA',m.o+'%','target 90 to 95%'],['P90 days to live',m.p90,'was 42'],['ARR live, studios and chains',K(m.sa+m.ca),'illustrative'],['Chain locations live',m.ll+' of '+m.tl,m.risks.length+' chain at risk']]);$('et').innerHTML=spark(w)}
+if(tab==='chain'){$('gt').innerHTML=`<p style="margin:0 0 8px">${chip(m.st>=4?'G':'A',m.st+' of 4')} 90%+ on time, four weeks running</p><p style="margin:0 0 8px">${chip(w>=15?'G':'N',w>=15?'Staffed':'Week 15')} Chain pod: 3 specialists, separate from the studio pod</p><p style="margin:0">${chip(m.open?'G':'N',m.open?'Agreed':'Pending')} Template lock and wave rule signed off</p>`;
+$('cc').innerHTML=m.cu==null?'<span class="mut">Pod is hired once the gate passes.</span>':`<b style="font-size:22px">${m.cu}%</b> utilised<div class="bar"><i style="width:${m.cu}%"></i></div><span class="mut">Capacity is sized to locations in flight.</span>`;
+$('ct2').innerHTML='<table><tr><th>Chain</th><th>Locations live</th><th>Forecast complete</th><th>Legacy contract ends</th><th></th></tr>'+m.cl.map(c=>`<tr><td>${c.n}<br><span class="mut">${K(c.arr)} ARR</span></td><td>${c.live} of ${c.tot}<div class="bar"><i style="width:${100*c.live/c.tot}%"></i></div></td><td>Week ${c.fc}</td><td>Week ${c.dl}</td><td>${chip(c.st[0],c.st[1])}</td></tr>`).join('')+'</table>';$('fx').textContent=fix?'Undo: show the risk again':'Apply the ask: start the processor transfer at signature'}
+if(tab==='email')mail(w,m)}
+function quote(m){const a=+$('q1').value,b=+$('q2').value,d=+$('q3').value,s=Math.ceil(t)+(m.su>90?2:1);let h;
+if(a===2)h=`${chip('A','Chain program')}<p><b>Pilot live about 2.5 weeks after kickoff, then waves of 3 locations every 2 weeks.</b><br><span class="mut">${m.open?'Next chain kickoff slot: Week '+Math.max(s,15):'Not open until the chain-ready gate passes (Week '+UW+')'}. Confirm the legacy contract end before quoting.</span></p>`;
+else{const n=b===2?28:(d||a)?21:14;h=`${chip(n===14?'G':'A',n===14?'Standard':'Standard+')}<p><b>${n} days from kickoff, go-live about Week ${(s+n/7).toFixed(1)}</b><br><span class="mut">Kickoff slot: Week ${s}. ${b===2?'Processor transfer takes 20 days and runs in parallel.':'Lane set by the scoping sheet.'}</span></p>`}
+$('qo').innerHTML=h}
+function mail(w,m){const wn=Math.min(END,Math.floor(w)),p=M(Math.max(1,w-1)),r=m.risks,tot=m.sa+m.ca,pt=p.sa+p.ca,d=m.o-p.o;
+const cf=m.cl.reduce((a,c)=>a+c.fl,0),cfa=m.cl.reduce((a,c)=>a+c.fl*c.arr/c.tot,0),n=14+cf,ar=14*3.6+cfa,ns=[.3,.35,.22].map(x=>Math.round(n*x));ns.push(n-ns[0]-ns[1]-ns[2]);
+const st=['Kickoff','Data migration','Payments and training','Go-live ready'],fw=[100,82,64,46],fcol=['#12202B','#2F5BEA','#5B8DEF','#0F8B8D'];
+const ks=[];for(let k=1;k<=wn;k+=Math.max(1,Math.ceil(wn/12)))ks.push(k);const bw=190/ks.length;
+const bars=ks.map((k,i)=>{const h=ot(k)*.9;return`<rect x="${20+i*bw}" y="${110-h}" width="${bw*.7}" height="${h}" fill="#2F5BEA"/><text x="${20+i*bw}" y="${106-h}" font-size="7" fill="currentColor">${ot(k)}</text><text x="${20+i*bw}" y="122" font-size="7" fill="currentColor">${k}</text>`}).join('');
+const ln=ks.map((k,i)=>(20+i*bw+bw*.35)+','+(110-Math.round(42-(ot(k)-45)/48*25)*1.8)).join(' ');
+const cap=(l,v)=>`<div class="mut">${l}${v==null?'':': '+v+'%'}</div><div class="bar"><i style="width:${v==null?0:v}%;background:${v>90?'var(--red)':'#2F5BEA'}"></i></div>`;
+const cy=Math.max(11,38-Math.round((m.o-45)/48*26)),cl=m.cl,rows=w<15?[['Pilates Loft',3.6,cy+' days ('+(cy-14>0?'+':'')+(cy-14)+'d)','Standard lane; export request sent on the handoff call.'],['Flow Yoga',4.8,Math.max(10,cy-2)+' days ('+(Math.max(10,cy-2)-21)+'d)','Standard+ lane quoted at scoping, not 2 weeks.'],['Reform Co.',4.8,Math.max(10,cy-1)+' days','First file validated the day it arrived.']]:
+cl.slice(0,2).map(c=>[c.n,c.arr,c.live>0?Math.round((c.s+2.5-c.s)*7)+' days to pilot':c.st[1],c.risk?`Forecast Week ${c.fc} vs contract end Week ${c.dl}.`:`${c.live} of ${c.tot} locations live; contract ends Week ${c.dl}.`]).concat([['Flow Yoga',4.8,Math.max(10,cy-2)+' days','Single-studio lane unaffected by chain work.']]);
+const dl=(x,y)=>`<span class="ch ${x}">${y}</span>`;
+const as=[r.length?`<b>Legacy processor transfer (Sales):</b> ${r[0].n} is forecast to finish Week ${r[0].fc} against a Week ${r[0].dl} contract end. <b>Ask:</b> confirm the processor with the buyer at signature and start the transfer now, which recovers about 1.5 weeks.`:`<b>Contract dates (Sales):</b> every chain is forecast inside its legacy contract end. <b>Ask:</b> keep confirming the processor at signature.`,
+`<b>First-file hygiene (Sales handover):</b> ${100-m.o}% of recent kickoffs missed the first-file date. <b>Ask:</b> enforce the export request, with acknowledgment, on the handoff call.`,
+`<b>Pod bandwidth (Services and Finance):</b> single-studio pod at ${m.su}%${m.cu!=null?', chain pod at '+m.cu+'%':''}. <b>Ask:</b> ${m.su>90?'approve one more implementation owner before the next intake.':w>=UW?'prioritise the bulk-clone tool for wave releases (Product and Eng).':'none yet; the gate decides when the chain pod is hired.'}`];
+$('ml').innerHTML=`<div class="mh"><small>EXECUTIVE BRIEFING • ONBOARDING AND GO-LIVE</small><h3>Weekly Go-Live Pulse</h3><small>Prepared by Madhu Poonacha, Head of Onboarding • Week ${wn} • illustrative data</small></div><div class="mb">
+<div class="tk"><b>Executive Takeaway:</b> ${m.o}% of single-studio go-lives are inside the SLA, with P90 at ${m.p90} days (42 at the start). ${w>=UW?`Chain rollouts are under way: ${m.ll} of ${m.tl} locations live and ${K(m.ca)} chain ARR.`:`${m.on} of 5 fixes are live; chains start once the gate passes (Week ${UW}).`} ${r.length?'One chain needs help to hold its contract date.':'Nothing needs escalation.'}</div>
+<div class="m3"><div>INSIDE SLA<b>${m.o}%</b>${dl(d>0?'G':'N',d>0?'▲ +'+d+' pts vs last week':'steady')}</div><div>P90 DAYS TO LIVE<b>${m.p90}</b>${dl('G','▼ '+(42-m.p90)+' days faster than Week 1')}</div><div>ARR LIVE<b>${K(tot)}</b>${dl(tot>pt?'G':'N','▲ +'+K(tot-pt)+' vs last week')}</div></div>
+<div class="grid k" style="margin:12px 0"><div><h4>On-time % (bars) vs P90 days (line), by week</h4><svg viewBox="0 0 230 130" width="100%" role="img" aria-label="On-time rate and P90 by week">${bars}<polyline fill="none" stroke="#0F8B8D" stroke-width="2" points="${ln}"/></svg></div>
+<div><h4>Active pipeline by stage</h4>${st.map((s,i)=>`<div style="width:${fw[i]}%;margin:0 auto 3px;background:${fcol[i]};color:#fff;padding:5px 4px;font-size:11.5px;text-align:center;border-radius:3px">${s}: ${ns[i]} / ${K(ns[i]*ar/n)}</div>`).join('')}</div>
+<div><h4>Team capacity and utilisation</h4>${cap('Onboarding owners',m.su)}${cap('Data and import specialists',Math.max(60,m.su-8))}${m.cu==null?cap('Chain pod (hiring, Week 15)',null):cap('Chain pod',m.cu)}</div></div>
+<div class="tw"><table><tr><th>ACCOUNT</th><th>ARR</th><th>CYCLE TIME</th><th>STRATEGIC IMPACT</th></tr>${rows.map(x=>`<tr><td>${x[0]}</td><td>${K(x[1])}</td><td>${x[2]}</td><td>${x[3]}</td></tr>`).join('')}</table></div>
+<div class="ask" style="margin-top:12px"><ul>${as.map(x=>`<li>${x}</li>`).join('')}</ul></div></div><div class="mut" style="text-align:center;padding:10px;background:var(--bg)">Confidential • Internal Executive Distribution Only</div>`}
+$('nav').innerHTML=Object.keys(TN).map(k=>`<button data-t="${k}">${TN[k]}</button>`).join('');
+$('nav').onclick=e=>{const k=e.target.dataset.t;if(k){tab=k;play=false;$('pp').textContent='Play';render()}};
+['q1','q2','q3'].forEach(i=>$(i).onchange=()=>quote(M(t)));
+$('pp').onclick=()=>{play=!play;$('pp').textContent=play?'Pause':'Play';if(play)follow()};$('sp').onclick=()=>{sp=sp===1?2:sp===2?4:1;$('sp').textContent=sp+'×'};
+$('rs').onclick=()=>{t=1;play=true;$('pp').textContent='Pause';fix=false;follow();render()};$('fx').onclick=()=>{fix=!fix;render()};
+$('sc').oninput=e=>{t=+e.target.value;follow();render()};
+function ci(){let c=0;CPT.forEach((x,i)=>{if(t>=x[0])c=i});return c}
+function follow(){tab=CPT[ci()][1]}
+$('nx').onclick=()=>{const c=Math.min(CPT.length-1,ci()+1);t=CPT[c][0];follow();render()};$('pv').onclick=()=>{const c=Math.max(0,ci()-1);t=CPT[c][0];follow();render()};
+follow();render();
+setInterval(()=>{if(!play)return;const o=ci();t=Math.min(END,t+.045*sp);if(ci()!==o)follow();if(t>=END){play=false;$('pp').textContent='Play'}render()},200);
 </script></body></html>
