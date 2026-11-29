@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Signature to go-live: control tower (illustrative)</title>
 <style>
-:root{--ink:#12202B;--mut:#5B6B77;--bg:#EEF2F4;--card:#fff;--line:#D8E0E5;--teal:#0F8B8D;--amb:#E39B0B;--red:#D64550;--blue:#2F5BEA;--tealbg:#DDF1F0;--ambbg:#FBEFD3;--redbg:#F9E0E2}
-@media(prefers-color-scheme:dark){:root{--ink:#E8EEF2;--mut:#9DB0BD;--bg:#0F1A22;--card:#16252F;--line:#27394570;--tealbg:#0E3A3B;--ambbg:#40320F;--redbg:#43191D}}
+:root{--ink:#12202B;--mut:#5B6B77;--bg:#EEF2F4;--card:#fff;--line:#D8E0E5;--teal:#0F8B8D;--amb:#B87400;--red:#D64550;--blue:#2F5BEA;--tealbg:#DDF1F0;--ambbg:#FBEFD3;--redbg:#F9E0E2}
+@media(prefers-color-scheme:dark){:root{--ink:#E8EEF2;--mut:#9DB0BD;--bg:#0F1A22;--card:#16252F;--line:#2A3D49;--teal:#38C2C4;--amb:#F0B340;--tealbg:#0E3A3B;--ambbg:#40320F;--redbg:#43191D}}
 *{box-sizing:border-box}html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.45 "Avenir Next","Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
 .wrap{max-width:1180px;margin:0 auto;padding:16px}
@@ -11,12 +11,13 @@ header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:s
 h1{font-size:20px;margin:0;letter-spacing:-.01em}h1 small{display:block;font-weight:500;color:var(--mut);font-size:13px}
 .ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 button,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
-button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 button.inj{border-color:var(--red);color:var(--red)}
-.clock{display:flex;align-items:center;gap:12px;margin:12px 0}.clock b{font-size:28px;min-width:92px}.clock input{flex:1}
+.clock{display:flex;align-items:center;gap:12px;margin:12px 0 4px}.clock b{font-size:28px;min-width:92px}.clock input{flex:1}
+#st{min-height:20px;font-size:13px;color:var(--mut);margin-bottom:8px}
 .cap{background:var(--ink);color:var(--bg);border-radius:12px;padding:14px 18px;margin-bottom:14px}
-.cap h2{margin:0 0 2px;font-size:17px}.cap p{margin:0;opacity:.88;max-width:78ch}
-.grid{display:grid;gap:14px}.k{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.two{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.cap h2{margin:0 0 2px;font-size:17px}.cap p{margin:0;opacity:.9;max-width:78ch}
+.grid{display:grid;gap:14px}.k{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}.two{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
 @media(max-width:900px){.two{grid-template-columns:1fr}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
 .card h3{margin:0 0 8px;font-size:15px}.kpi b{display:block;font-size:26px;letter-spacing:-.02em}.kpi span{color:var(--mut);font-size:13px}
@@ -25,8 +26,8 @@ button.inj{border-color:var(--red);color:var(--red)}
 .ch{padding:2px 8px;border-radius:99px;font-size:12px;font-weight:600}.G{background:var(--tealbg);color:var(--teal)}.A{background:var(--ambbg);color:var(--amb)}.R{background:var(--redbg);color:var(--red)}.N{background:var(--line);color:var(--mut)}
 .feed p{margin:0 0 8px;font-size:13.5px}.feed small{color:var(--mut)}
 .bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--blue)}
-.big{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.big .kpi b{font-size:44px}
-.verdict{font-size:18px;font-weight:600;padding:14px 18px;border-radius:12px;margin-bottom:14px}
+.big{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.big .kpi b{font-size:40px}
+.verdict{font-size:17px;font-weight:600;padding:14px 18px;border-radius:12px;margin-bottom:14px}
 .ga{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:700px){.ga{grid-template-columns:1fr}}
 .ga li{margin-bottom:4px}.ga ul{margin:0;padding-left:18px}
 footer{color:var(--mut);font-size:12.5px;margin:16px 0 8px}
@@ -34,77 +35,87 @@ select{margin:2px 0 8px;width:100%}label{font-size:13px;color:var(--mut)}
 .hide{display:none}
 </style></head><body><div class="wrap">
 <header><h1>Signature to go-live control tower<small>Auto-running emulator · synthetic data for illustration</small></h1>
-<div class="ctl"><button id="tS" class="on">Sales view</button><button id="tE">Exec view</button><span style="width:8px"></span>
-<button id="pp">Pause</button><button id="sp">1×</button><button id="rs">Restart</button><button id="ij" class="inj">Inject late export</button></div></header>
+<div class="ctl"><button id="tS" aria-pressed="true">Sales view</button><button id="tE" aria-pressed="false">Exec view</button><span style="width:8px"></span>
+<button id="pp">Pause</button><button id="sp" aria-label="Playback speed">1×</button><button id="rs">Restart</button><button id="ij" class="inj">Inject late export</button></div></header>
 <div class="clock"><b id="day">Day 0</b><input id="sc" type="range" min="0" max="50" step="1" value="0" aria-label="Scrub timeline"></div>
+<div id="st" role="status" aria-live="polite"></div>
 <div class="cap"><h2 id="ct"></h2><p id="cx"></p></div>
 
 <section id="sales"><div class="grid k" id="kp"></div>
 <div class="grid two" style="margin-top:14px">
 <div class="card tw"><h3>Every implementation, coloured by forecast</h3><div id="tb"></div></div>
 <div class="grid" style="align-content:start">
-<div class="card"><h3>Quote a date</h3><label>Locations</label><select id="q1"><option value="0">1 studio</option><option value="1">2 to 4</option><option value="2">5 or more</option></select>
-<label>Hardware or payments</label><select id="q2"><option value="0">Standard</option><option value="1">Custom</option></select>
-<label>Source data</label><select id="q3"><option value="0">Clean export</option><option value="1">Messy</option></select><div id="qo"></div></div>
+<div class="card"><h3>Quote a date</h3><label for="q1">Locations</label><select id="q1"><option value="0">1 studio</option><option value="1">2 to 4</option><option value="2">5 or more</option></select>
+<label for="q2">Hardware or payments</label><select id="q2"><option value="0">Standard</option><option value="1">Custom</option></select>
+<label for="q3">Source data</label><select id="q3"><option value="0">Clean export</option><option value="1">Messy</option></select><div id="qo"></div></div>
 <div class="card"><h3>Capacity</h3><div id="cp"></div></div>
 <div class="card feed"><h3>Exceptions and escalations</h3><div id="fd"></div></div></div></div></section>
 
 <section id="exec" class="hide"><div id="vd" class="verdict"></div><div class="grid big" id="ek"></div>
-<div class="grid two" style="margin-top:14px"><div class="card"><h3>On-time rate across the quarter so far</h3><div id="sl"></div></div>
+<div class="grid two" style="margin-top:14px"><div class="card"><h3>Realized on-time rate, quarter so far</h3><div id="sl"></div></div>
 <div class="card"><h3>Live now</h3><div id="lv"></div></div></div>
-<div class="ga" style="margin-top:14px"><div class="card"><h3>What Sales gets</h3><ul><li>A go-live date that holds, quotable in competitive deals</li><li>Implementation load visible weeks before it lands</li><li>Day-30 expansion signals handed to the AE</li></ul></div>
+<div class="card feed" style="margin-top:14px"><h3>Needs a leadership decision this week</h3><div id="dq"></div></div>
+<div class="ga" style="margin-top:14px"><div class="card"><h3>What Sales gets</h3><ul><li>A go-live date that holds, quotable in competitive deals</li><li>Implementation load visible weeks before it lands</li><li>Expansion signals handed to the AE 10 days after go-live</li></ul></div>
 <div class="card"><h3>What I would ask of Sales</h3><ul><li>A 3-minute scoping sheet on every deal</li><li>Quote only the lane the sheet qualifies</li><li>Book the kickoff slot at signature</li></ul></div></div></section>
 
-<footer>"Live" means: member and package data reconciled; Stripe or Adyen payments tested with a charge and refund; schedule and branded app or web booking published; first live check-in and first auto-pay run completed. All figures are illustrative, based on boutique-studio SaaS benchmarks, and are not Kenko AI numbers. Misses within 2 days of commit count as inside the SLA.</footer></div>
+<footer>"Live" means: member and package data reconciled; payment processor tested with a charge and refund; schedule and branded app or web booking published; first live check-in completed and first auto-pay scheduled and test-run. All figures are illustrative assumptions (lanes of 14, 21 and 35 days; 7 concurrent projects; about $3 to $5K ARR per location), not Kenko AI numbers or external benchmarks. A delay becomes visible only when the day-3 input check fails, and colours change from that moment. Misses within 2 days of commit count as inside the SLA; strict on-time is shown beside it.</footer></div>
 <script>
-const LN={S:14,'S+':21,C:35},NM={S:'Standard','S+':'Standard+',C:'Complex'},GN=['Data reconciled','Payments tested','Schedule and app live','Check-in and auto-pay'],GF=[.5,.65,.85,1],CAPN=7,TARGET=92,END=50;
-const LAD=['Flagged, re-plan drafted','Reminder sent (+2 days)','AE call booked (+4 days)','Exec sponsor looped (+7 days)'];
-const SEED=[['Pilates Loft','S',0,3.6,0,1],['Barre House','S',1,3.6,4,0],['Iron Box Boxing','S',2,3,0,0],['Flow Yoga','S+',3,4.8,0,1],['Summit Fitness, 8 locations','C',4,96,6,1],['Cycle Lab','S',5,4.2,0,0],['Reform Co.','S+',6,4.8,0,0],['HIIT Collective','S',9,3.6,0,0],['Studio Nine','S+',11,4.8,2,0],['Lotus Yoga','S',13,2.4,0,0],['Core Pilates','S',16,3.6,0,1],['PowerHaus, 12 locations','C',18,140,0,0],['Bloom Barre','S',20,3.6,0,0],['Stride Run Club','S+',24,4.2,0,0]];
+const LN={S:14,'S+':21,C:35},NM={S:'Standard','S+':'Standard+',C:'Complex'},GN=['Data reconciled','Payments tested','Schedule and app live','Check-in and auto-pay'],GF=[.5,.65,.85,1],CAPN=7,TARGET=92,END=50,GR=2,INJ=8;
+const LAD=['Flagged, re-plan drafted','Reminder sent (+2 days)','AE call booked (+4 days)','Executive sponsor looped (+7 days)'];
+const SEED=[['Pilates Loft','S',0,3.6,0,1],['Barre House','S',1,3.6,4,0],['Iron Box Boxing','S',2,3,0,0],['Flow Yoga','S+',3,4.8,0,1],['Summit Fitness, 8 locations','C',4,25.6,9,1],['Cycle Lab','S',5,4.2,0,0],['Reform Co.','S+',6,4.8,0,0],['HIIT Collective','S',9,3.6,0,0],['Studio Nine','S+',11,4.8,2,0],['Lotus Yoga','S',13,2.4,0,0],['Core Pilates','S',16,3.6,0,1],['PowerHaus, 12 locations','C',18,38.4,0,0],['Bloom Barre','S',20,3.6,0,0],['Stride Run Club','S+',24,4.2,0,0]];
 const CP=[[0,'Quote only what can hold','Sales answers a short scoping sheet and the lane sets the date. Each deal takes a kickoff slot, so nobody sells a date the team cannot deliver.','Every deal is quoted from a lane and a booked slot.'],
-[4,'Inputs are due on day 3','Late exports cause most slips. Watch the ladder fire: reminder at +2 days, AE call at +4, executive sponsor at +7.','Misses start with the customer, so we escalate early.'],
-[10,'Colour follows the forecast','Amber and red rows are forecast misses, caught by day 7 and re-planned with the buyer rather than slipped quietly.','Exceptions are caught early, owned and communicated.'],
-[20,'Gates, not dates','Go-live needs data reconciled, payments tested, schedule and app live, then first check-in and auto-pay. If a gate fails, the date moves.','No launch goes live on a failed gate.'],
-[32,'Revenue view','Live ARR climbs, P90 shows the tail, and live deals with expansion signals hand off to the AE.','Revenue goes live sooner and expansion is handed to Sales.']];
-let D,t,sp=1,play=true,view='S',hist=[];
-const $=id=>document.getElementById(id),K=v=>'$'+(v>=100?Math.round(v):v.toFixed(1))+'K';
-function reset(){D=SEED.map(a=>({n:a[0],l:a[1],s:a[2],a:a[3],d:a[4],x:a[5]}));t=0;hist=[]}
-function calc(r,T){const L=LN[r.l],e=T-r.s,live=e>=L+r.d,m=Math.min(Math.max(e,0),3+r.d);
-return{...r,L,e,live,booked:e<0,g:GF.filter(f=>e>=f*L+r.d).length,commit:r.s+L,fc:r.s+L+r.d,fl:r.d>0&&e>=3,lv:m>=10?3:m>=7?2:m>=5?1:0}}
-function stats(T){const l=D.map(r=>calc(r,T)),live=l.filter(r=>r.live),fl=l.filter(r=>!r.live&&!r.booked),ok=live.filter(r=>r.d<=2).length,
-pct=live.length?Math.round(100*ok/live.length):100,du=live.map(r=>r.L+r.d).sort((a,b)=>a-b),p90=du.length?du[Math.ceil(.9*du.length)-1]:0,ex=l.filter(r=>r.fl||(r.live&&r.d>0&&T-r.s>=3));
-let slot=Math.ceil(T);for(;slot<T+80;slot++){if(l.filter(r=>slot>=r.s&&slot<r.fc).length<CAPN)break}
-const sum=a=>a.reduce((x,r)=>x+r.a,0);
-return{l,live,fl,pct,p90,ex,slot,arrLive:sum(live),arrFl:sum(fl),late:sum(fl.filter(r=>r.d>2)),exp:live.filter(r=>r.x&&T-r.s-r.L-r.d>=10).length,booked:l.filter(r=>r.booked).length}}
-const chip=(c,x)=>`<span class="ch ${c}">${x}</span>`;
-function render(){const T=Math.floor(t),S=stats(t);hist[T]=S.pct;
+[4,'Inputs are due on day 3','Late exports cause most slips. On day 3 the check fails, the account is flagged, and the ladder starts: reminder at +2 days, AE call at +4, executive sponsor at +7.','Misses start with the customer, so we flag them by rule on day 3 and escalate early.'],
+[10,'Colour follows the forecast','Amber and red rows only appear once an exception is raised. Each is re-planned with the buyer and has an owner, not a silent slip.','Exceptions are flagged with weeks of runway, owned and communicated.'],
+[20,'Gates, not dates','Go-live needs data reconciled, payments tested, schedule and app live, then first check-in and auto-pay set up. If a gate fails, the date moves.','No launch goes live on a failed gate.'],
+[32,'Revenue view','Live ARR climbs, the tail shows as P90 overrun, and live deals with expansion signals hand off to the AE. The largest slip needs an executive call.','Revenue goes live sooner, and leadership sees which accounts need a decision.']];
+let D,t,sp=1,play=true,view='S';
+const $=id=>document.getElementById(id),K=v=>'$'+(v>=100?Math.round(v):v.toFixed(1))+'K',chip=(c,x)=>`<span class="ch ${c}">${x}</span>`;
+function reset(){D=SEED.map(a=>({n:a[0],l:a[1],s:a[2],a:a[3],d:a[4],x:a[5]}));t=0;$('st').textContent=''}
+function calc(r,T){const L=LN[r.l],e=T-r.s,live=e>=L+r.d,fg=r.d>0&&e>=3,vd=fg?r.d:0,od=fg?Math.min(e-3,r.d):0;
+return{...r,L,e,live,booked:e<0,fg,vd,commit:r.s+L,fc:r.s+L+vd,end:r.s+L+r.d,g:GF.filter(f=>e>=f*L+vd).length,lv:od>=7?3:od>=4?2:od>=2?1:0}}
+function stats(T){const l=D.map(r=>calc(r,T)),live=l.filter(r=>r.live),fl=l.filter(r=>!r.live&&!r.booked),st=l.filter(r=>!r.booked),n=live.length,
+pct=n?Math.round(100*live.filter(r=>r.d<=GR).length/n):null,spct=n?Math.round(100*live.filter(r=>r.d===0).length/n):null,
+fpct=st.length?Math.round(100*st.filter(r=>r.vd<=GR).length/st.length):null,ov=live.map(r=>r.d).sort((a,b)=>a-b),p90=n?ov[Math.ceil(.9*n)-1]:null,
+ex=l.filter(r=>r.fg),early=ex.filter(r=>r.commit-(r.s+3)>=7).length,sum=a=>a.reduce((x,r)=>x+r.a,0);
+return{l,live,fl,n,pct,spct,fpct,p90,ex,early,arrLive:sum(live),arrFl:sum(fl),late:sum(fl.filter(r=>r.vd>GR)),exp:live.filter(r=>r.x&&T-r.end>=10).length,booked:l.filter(r=>r.booked).length}}
+function slotFor(l,T){let s=Math.ceil(T);for(;s<T+80;s++)if(l.filter(r=>s>=r.s&&s<r.fc).length<CAPN)break;return s}
+function series(T){const a=[];for(let d=0;d<=T;d++){const v=D.map(r=>calc(r,d)).filter(r=>r.live);a.push(v.length?Math.round(100*v.filter(r=>r.d<=GR).length/v.length):null)}return a}
+const nx=r=>r.lv>=3?'Ask: executive sponsor call this week.':r.lv===2?'AE call booked. Sponsor next if no reply by +7 days.':'Owner working it. No leadership action yet.';
+function render(){const T=Math.floor(t),S=stats(T);
 $('day').textContent='Day '+T;$('sc').value=T;
 let c=CP[0];CP.forEach(p=>{if(T>=p[0])c=p});$('ct').textContent=c[1];$('cx').textContent=view==='S'?c[2]:c[3];
+const pc=S.pct==null?'n/a':S.pct+'%';
 if(view==='S'){
-$('kp').innerHTML=[['ARR in flight',K(S.arrFl),S.fl.length+' implementations running'],['ARR live',K(S.arrLive),S.live.length+' studios live'],['Inside the SLA',S.pct+'%','target '+TARGET+'%'],['Caught by day 7',S.ex.length?S.ex.length+' of '+S.ex.length:'none yet','every exception flagged early'],['P90 time to live',S.p90?S.p90+' days':'n/a','tail, not average'],['Expansion handoffs',S.exp,'ready for the AE']].map(k=>`<div class="card kpi"><span>${k[0]}</span><b>${k[1]}</b><span>${k[2]}</span></div>`).join('');
-$('tb').innerHTML='<table><tr><th>Studio</th><th>Lane</th><th>Gates</th><th>Next gate</th><th>Commit</th><th>Forecast</th><th></th></tr>'+S.l.filter(r=>!r.live||T-r.s-r.L-r.d<8).sort((a,b)=>a.booked-b.booked||b.d-a.d).map(r=>{
-const st=r.live?chip('G','Live'):r.booked?chip('N','Booked'):r.d>2?chip('R','Late, re-planned'):r.d>0?chip('A','Watch'):chip('G','On track');
-const gs=[0,1,2,3].map(i=>`<i class="${i<r.g?'d':(i===r.g&&r.d>0&&!r.live&&!r.booked?'w':'')}"></i>`).join('');
-return `<tr><td>${r.n}</td><td>${NM[r.l]}</td><td><div class="g">${gs}</div></td><td>${r.live?'Hypercare':r.booked?'Starts day '+r.s:GN[Math.min(r.g,3)]}</td><td>Day ${r.commit}</td><td>Day ${r.fc}</td><td>${st}</td></tr>`}).join('')+'</table>';
-const n=S.l.filter(r=>!r.live&&!r.booked).length;
-$('cp').innerHTML=`<b style="font-size:22px">${n} of ${CAPN}</b> slots in use<div class="bar"><i style="width:${Math.min(100,100*n/CAPN)}%;background:${n>=CAPN?'var(--red)':'var(--blue)'}"></i></div><span style="color:var(--mut);font-size:13px">Next bookable kickoff: Day ${S.slot}. ${S.booked} deals booked ahead.</span>`;
-$('fd').innerHTML=S.ex.length?S.ex.map(r=>`<p><b>${r.n}</b>: export ${r.d} days late. ${r.live?'Resolved, went live Day '+r.fc+'.':LAD[r.lv]+'. New date Day '+r.fc+' agreed with the buyer.'}<br><small>${r.live?'Closed':'Owner and backup assigned'} · ${K(r.a)} ARR</small></p>`).join(''):'<p><small>No exceptions yet.</small></p>';
-quote(S)}else{
-const ok=S.pct>=TARGET;$('vd').style.background=ok?'var(--tealbg)':'var(--ambbg)';$('vd').style.color=ok?'var(--teal)':'var(--amb)';
-$('vd').textContent=ok?'On track: '+S.pct+'% live inside the SLA':S.pct+'% inside the SLA, '+(TARGET-S.pct)+' points under target. Every miss was flagged by day 7 and has an owner and a date.';
-$('ek').innerHTML=[['Inside the SLA',S.pct+'%','target '+TARGET+'%'],['P90 days to live',S.p90||'n/a','promise: 14, 21 or 35 by lane'],['ARR forecast late',K(S.late),'of '+K(S.arrFl)+' in flight'],['Exceptions caught by day 7',S.ex.length?'100%':'n/a',S.ex.length+' flagged, all owned']].map(k=>`<div class="card kpi"><span>${k[0]}</span><b>${k[1]}</b><span>${k[2]}</span></div>`).join('');
-const pts=hist.map((v,i)=>v==null?'':(i*14+6)+','+(80-v*0.7)).filter(Boolean).join(' ');
-$('sl').innerHTML=`<svg viewBox="0 0 720 90" width="100%" role="img" aria-label="On-time rate over time"><line x1="0" x2="720" y1="${80-TARGET*.7}" y2="${80-TARGET*.7}" stroke="var(--mut)" stroke-dasharray="4 4"/><polyline fill="none" stroke="var(--blue)" stroke-width="3" points="${pts}"/></svg><span style="color:var(--mut);font-size:13px">Dashed line is the ${TARGET}% target.</span>`;
-$('lv').innerHTML=`<b style="font-size:30px">${K(S.arrLive)}</b> ARR live<br><span style="color:var(--mut)">${S.live.length} studios, ${S.exp} expansion handoffs ready</span>`}}
-function quote(S){const a=+$('q1').value,b=+$('q2').value,m=+$('q3').value,ln=a==2||m?'C':b?'S+':'S',w=S||stats(t);
-$('qo').innerHTML=`${chip(ln==='C'?'R':ln==='S'?'G':'A',NM[ln])}<p style="margin:8px 0 0"><b>Go-live by Day ${w.slot+LN[ln]}</b><br><span style="color:var(--mut);font-size:13px">Kickoff Day ${w.slot}, ${LN[ln]} day lane${ln==='C'?', own project plan':''}.</span></p>`}
-['q1','q2','q3'].forEach(i=>$(i).onchange=()=>quote());
+$('kp').innerHTML=[['ARR in flight',K(S.arrFl),S.fl.length+' implementations running'],['ARR live',K(S.arrLive),S.n+' studios live'],['Inside the SLA',pc,S.n?'strict on-time '+S.spct+'% · '+S.n+' live · target '+TARGET+'%':'no go-lives yet · target '+TARGET+'%'],['Flagged with 7+ days of runway',S.ex.length?S.early+' of '+S.ex.length:'none yet','automatic flag on day 3, measured against commit'],['P90 overrun',S.p90==null?'n/a':S.p90+' days','days past commit, live studios'],['Expansion handoffs',S.exp,'live 10+ days with a signal']].map(k=>`<div class="card kpi"><span>${k[0]}</span><b>${k[1]}</b><span>${k[2]}</span></div>`).join('');
+$('tb').innerHTML='<table><tr><th scope="col">Studio</th><th scope="col">Lane</th><th scope="col">Gates</th><th scope="col">Next gate</th><th scope="col">Commit</th><th scope="col">Forecast</th><th scope="col">Status</th></tr>'+S.l.filter(r=>!r.live||T-r.end<8).sort((a,b)=>a.booked-b.booked||b.vd-a.vd).map(r=>{
+const s=r.live?chip('G','Live'):r.booked?chip('N','Booked'):r.vd>GR?chip('R','Late, re-planned'):r.vd>0?chip('A','Watch'):chip('G','On track');
+const gs=[0,1,2,3].map(i=>`<i class="${i<r.g?'d':(i===r.g&&r.fg&&!r.live?'w':'')}"></i>`).join('');
+return `<tr><td>${r.n}</td><td>${NM[r.l]}</td><td><div class="g" aria-label="${r.g} of 4 gates">${gs}</div></td><td>${r.live?'Hypercare':r.booked?'Starts day '+r.s:GN[Math.min(r.g,3)]}</td><td>Day ${r.commit}</td><td>Day ${r.fc}</td><td>${s}</td></tr>`}).join('')+'</table>';
+const n=S.fl.length;
+$('cp').innerHTML=`<b style="font-size:22px">${n} of ${CAPN}</b> slots in use<div class="bar"><i style="width:${Math.min(100,100*n/CAPN)}%;background:${n>=CAPN?'var(--red)':'var(--blue)'}"></i></div><span style="color:var(--mut);font-size:13px">Next bookable kickoff: Day ${slotFor(S.l,T)}. ${S.booked} deals booked ahead.</span>`;
+$('fd').innerHTML=S.ex.length?S.ex.map(r=>`<p><b>${r.n}</b>: export ${r.d} days late. ${r.live?'Resolved, went live Day '+r.end+'.':LAD[r.lv]+'. New date Day '+r.fc+' agreed with the buyer.'}<br><small>${r.live?'Closed':'Owner and backup assigned'} · ${K(r.a)} ARR</small></p>`).join(''):'<p><small>No exceptions yet.</small></p>';
+quote(S,T)}else{
+const fp=S.fpct,ok=fp!=null&&fp>=TARGET,v=$('vd');
+v.style.background=fp==null?'var(--line)':ok?'var(--tealbg)':'var(--ambbg)';v.style.color=fp==null?'var(--mut)':ok?'var(--teal)':'var(--amb)';
+v.textContent=fp==null?'Waiting for the first deal to start.':(ok?'On track: ':'Under target: ')+fp+'% of started deals are forecast inside the SLA'+(S.n?'; '+pc+' of '+S.n+' live studios landed inside it.':'; no go-lives yet.')+(S.ex.length?' '+S.early+' of '+S.ex.length+' exceptions were flagged with 7+ days of runway.':'');
+$('ek').innerHTML=[['Forecast on-time',fp==null?'n/a':fp+'%','started deals including in flight · target '+TARGET+'%'],['Realized inside SLA',pc,S.n?'strict '+S.spct+'% · '+S.n+' live':'no go-lives yet'],['P90 overrun',S.p90==null?'n/a':S.p90+' days','past commit, live studios'],['ARR forecast late',K(S.late),'of '+K(S.arrFl)+' in flight']].map(k=>`<div class="card kpi"><span>${k[0]}</span><b>${k[1]}</b><span>${k[2]}</span></div>`).join('');
+const pts=series(T).map((v,i)=>v==null?'':(i*14+6)+','+(80-v*.7)).filter(Boolean).join(' ');
+$('sl').innerHTML=`<svg viewBox="0 0 720 90" width="100%" role="img" aria-label="Realized on-time rate over time"><line x1="0" x2="720" y1="${80-TARGET*.7}" y2="${80-TARGET*.7}" stroke="var(--mut)" stroke-dasharray="4 4"/><polyline fill="none" stroke="var(--blue)" stroke-width="3" points="${pts}"/></svg><span style="color:var(--mut);font-size:13px">Dashed line is the ${TARGET}% target. Early points rest on few live studios.</span>`;
+$('lv').innerHTML=`<b style="font-size:30px">${K(S.arrLive)}</b> ARR live<br><span style="color:var(--mut)">${S.n} studios, ${S.exp} expansion handoffs ready</span>`;
+const dq=S.ex.filter(r=>!r.live).sort((a,b)=>b.a-a.a);
+$('dq').innerHTML=dq.length?dq.map(r=>`<p><b>${r.n}</b> · ${K(r.a)} ARR<br><small>Commit Day ${r.commit}, forecast Day ${r.fc}. ${nx(r)}</small></p>`).join(''):'<p><small>Nothing needs a leadership decision right now.</small></p>'}}
+function quote(S,T){const a=+$('q1').value,b=+$('q2').value,m=+$('q3').value,ln=a==2||m?'C':b?'S+':'S',sl=slotFor(S.l,T),full=S.fl.length>=CAPN;
+$('qo').innerHTML=`${chip(ln==='C'?'R':ln==='S'?'G':'A',NM[ln])}<p style="margin:8px 0 0"><b>Go-live by Day ${sl+LN[ln]}</b><br><span style="color:var(--mut);font-size:13px">Kickoff Day ${sl}, ${LN[ln]} day lane${ln==='C'?', own project plan':''}.${full?' Capacity is full today, so the date starts at the next open slot.':''}${m?' Messy data moves this to the Complex lane.':''}</span></p>`}
+['q1','q2','q3'].forEach(i=>$(i).onchange=()=>render());
 $('tS').onclick=()=>sw('S');$('tE').onclick=()=>sw('E');
-function sw(v){view=v;$('sales').classList.toggle('hide',v!=='S');$('exec').classList.toggle('hide',v!=='E');$('tS').classList.toggle('on',v==='S');$('tE').classList.toggle('on',v==='E');render()}
-$('pp').onclick=()=>{play=!play;$('pp').textContent=play?'Pause':'Play'};
+function sw(v){view=v;$('sales').classList.toggle('hide',v!=='S');$('exec').classList.toggle('hide',v!=='E');$('tS').setAttribute('aria-pressed',v==='S');$('tE').setAttribute('aria-pressed',v==='E');render()}
+function setPlay(p){play=p;$('pp').textContent=p?'Pause':'Play'}
+$('pp').onclick=()=>{if(!play&&t>=END){reset()}setPlay(!play);render()};
 $('sp').onclick=()=>{sp=sp===1?2:sp===2?4:1;$('sp').textContent=sp+'×'};
-$('rs').onclick=()=>{reset();render()};
+$('rs').onclick=()=>{reset();setPlay(true);render()};
 $('sc').oninput=e=>{t=+e.target.value;render()};
-$('ij').onclick=()=>{const r=D.find(r=>r.s<=t&&t-r.s<3&&r.d===0&&r.l!=='C')||D.find(r=>r.s>t&&r.d===0&&r.l!=='C');if(r){r.d=4;if(view==='E'&&false)0}render()};
-reset();render();
-setInterval(()=>{if(!play)return;t+=.25*sp;if(t>=END)reset();render()},250);
+$('ij').onclick=()=>{const r=D.find(r=>r.d===0&&r.l!=='C'&&r.s<=t&&t-r.s<3)||D.find(r=>r.d===0&&r.l!=='C'&&r.s>t);
+$('st').textContent=r?(r.d=INJ,`Injected: ${r.n} export will arrive ${INJ} days late. It flags on Day ${r.s+3}.`):'No eligible account right now.';render()};
+reset();if(matchMedia('(prefers-reduced-motion: reduce)').matches)setPlay(false);render();
+setInterval(()=>{if(!play)return;t+=.25*sp;if(t>=END){t=END;setPlay(false)}render()},250);
 </script></body></html>
